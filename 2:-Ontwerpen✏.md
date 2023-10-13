@@ -5,7 +5,7 @@ Ik ben begonnen met het forken van de repo voor deze opdracht.
 Voordat ik begon met ontwerpen heb ik eerst meerdere schetsen gemaakt om wat ideeën te krijgen
 over hoe ik de pagina eruit zou willen laten zien.
 
-### De hi-fi wirefram ontwerp
+### De hi-fi wireframe ontwerp
 Dit is het ontwerp wat ik heb gekozen nadat ik meerdere schetsen heb gemaakt.
 ![image](https://github.com/Mossati/the-client-website/assets/47789542/bd8caf5a-8eca-4e65-a022-ed0a5606bca0)
 
