@@ -8,7 +8,7 @@ Er is ook een section element in verwerkt die de logo van SPATwater heeft en de 
 display flex waardoor ze op mobiel en/of tablet op 1 regel komen zonder de button te positioneren met position absolute.
 elke li item heeft een href met een id erin zodat wanneer je erop klikt er wordt gescrolled naar de articles met die ids.
 
-``html
+```html
 <nav>
             <section class="nav-heading">
                 <a href="#" class="nav-brand"><img src="./assets/logo_spatwater.png" width="100%" height="100%" alt="logo"></a>
@@ -25,22 +25,22 @@ elke li item heeft een href met een id erin zodat wanneer je erop klikt er wordt
                 <li class="nav-link"><a href="#contact" class="nav-btn btn-colored"><i class="fa-solid fa-people-pulling"></i> Hoe doe je mee?</a></li>
             </ul>
         </nav>
-``
+```
 
 ### Bewegende afbeelding
 Ik heb een section aangemaakt die ik heb gebruikt voor de navbar en de footer deze section heeft een background image die beweegt
 van links naar rechts in een oneindige loop zodat de navbar en footer eruit zien als bewegende wolken.
 De animatie is gemaakt door hulp met keyframes waarin ik de background position aan pas.
 
-``html
+```html
 <section class="moving-cloud"></section>
-``
-``css
+```
+```css
 @keyframes scrollCloud {
     from {background-position: 0 0;}
     to {background-position: -100% 0;}
   }
-``
+```
 
 ### Paragraphs
 Voor elke stuk tekst waar veel content in zit heb ik een deel weggehouden achter een button"Lees verder", wanneer je op deze button
@@ -48,7 +48,7 @@ klikt komt de rest van de tekst tevoorschijn door een functie te runnen vanuit j
 De span element met de "dots" id laat wat punten zien achter de tekst om aan te geven dat er nog meer tekst is, de span element met
 id "section-more" is de tekst die niet zichtbaar is voordat je om de button klikt.
 
-``html
+```html
 <article id="intro">
             <h2 class="intro-title">Welkom bij b-RAIN, de toekomst van ons water</h2>
             <p>Klimaatverandering zorgt voor meer droogte en wateroverlast door intense buien
@@ -65,9 +65,9 @@ id "section-more" is de tekst die niet zichtbaar is voordat je om de button klik
                 Het is tijd om slim met ons water om te gaan: be b-RAIN!</span></p>
                 <button onclick="readArticle1()" class="btn btn-read" id="btn-read1"><i class="fa-brands fa-readme"></i> lees verder</button>
         </article>
-``
+```
 
-``javascript
+```javascript
 function readArticle1() {
   var dots = document.getElementById("dots1");
   var moreText = document.getElementById("section-more1");
@@ -83,12 +83,13 @@ function readArticle1() {
     moreText.style.display = "inline";
   }
 }
-``
+```
+
 ### Contact formulier
 Ik heb een form gebruikt met inputs en labels die je kan invullen.
 De h3 tekst geeft aan dat wanneer je de form invult een mail wordt verstuurd met de informatie die je hebt aangegeven.
 
-``html
+```html
 <article id="contact">
             <h2 class="section-title">Contact</h2>
             <h3 class="contact-title">Kom met ons in gesprek!</h3>
@@ -110,7 +111,7 @@ De h3 tekst geeft aan dat wanneer je de form invult een mail wordt verstuurd met
                 </div>
             </section>
         </article>
-``
+```
 
 ## Code Conventies
 * Inspringen in met 1 Tab
