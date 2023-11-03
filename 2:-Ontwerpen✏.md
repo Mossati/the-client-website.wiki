@@ -20,4 +20,18 @@ van SPATwater. Ik heb ervoor gekozen om een wat donkere achtergrond te kiezen di
 een pagina over regen water.
 ![image](https://github.com/Mossati/the-client-website/assets/47789542/6383fbb7-09ab-436f-83cb-5df4f8c83fbb)
 
+### Update
+Tijdens sprint 3 heb ik de feedback van de opdrachtgever toegepast om de header een grotere afbeelding te geven zodat
+de landingspagina er beter uit ziet.
+![image](https://github.com/Mossati/the-client-website/assets/47789542/4fad35d1-1548-46a4-b31e-9784f4df1931)
+
+Ook heb ik de slider aangepast om duidelijk aan te geven hoe b-RAIN werkt.
+![image](https://github.com/Mossati/the-client-website/assets/47789542/4ce8b3dc-7489-4b3c-a3d9-542bb987aae3)
+![image](https://github.com/Mossati/the-client-website/assets/47789542/74a864c6-fc0a-4f76-b518-5273157522a4)
+![image](https://github.com/Mossati/the-client-website/assets/47789542/1df3fffa-2b1c-4441-bc96-e05619c235b0)
+![image](https://github.com/Mossati/the-client-website/assets/47789542/b44856af-84b6-4fc5-8e0d-b1240e5abf1b)
+![image](https://github.com/Mossati/the-client-website/assets/47789542/6ac73c21-7a58-455e-bce6-5e4e4ee39a94)
+![image](https://github.com/Mossati/the-client-website/assets/47789542/16edff74-b2db-41a0-ad11-875ea1a6f0fc)
+
+
 
